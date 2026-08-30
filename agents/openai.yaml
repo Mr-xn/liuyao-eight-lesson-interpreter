@@ -1,0 +1,4 @@
+interface:
+  display_name: "八讲六爻解读"
+  short_description: "只按八讲课程规则读取卦面，并给出含无术语总结的判断"
+  default_prompt: "使用 $liuyao-eight-lesson-interpreter，根据我给出的卦面和问题做解读。"
